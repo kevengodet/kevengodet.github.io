@@ -1,0 +1,31 @@
+---
+---
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3615 KEVEN</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/minitel.css">
+<script type="application/json" id="donnees">{"textes":{{ site.data.textes | jsonify }},"creations":{{ site.data.creations | jsonify }},"bibliotheques":{{ site.data.bibliotheques | jsonify }},"competences":{{ site.data.competences | jsonify }},"email":{{ site.email | jsonify }},"github":{{ site.github | jsonify }}}</script>
+<script src="/assets/minitel.js" defer></script>
+</head>
+<body>
+<noscript><p>Le Minitel a besoin de JavaScript. <a href="/">Revenir au manuel</a></p></noscript>
+<main class="ecran">
+  <header><span>3615 KEVEN</span><span>Bordeaux</span></header>
+  <div id="page"></div>
+  <form id="saisie">
+    <label for="code"></label>
+    <input id="code" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="16">
+    <p id="message" role="status"></p>
+  </form>
+</main>
+<div class="clavier">
+  <div><button type="button" data-touche="sommaire"></button><button type="button" data-touche="retour"></button><button type="button" data-touche="suite"></button><button type="button" data-touche="guide"></button><button type="submit" form="saisie" data-touche="envoi"></button></div>
+  <div><button type="button" data-touche="langue"></button><button type="button" data-touche="gris"></button><button type="button" data-touche="fin"></button></div>
+</div>
+</body>
+</html>

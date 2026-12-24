@@ -1,0 +1,56 @@
+fr:
+  titre: Keven, lead développeur à Bordeaux
+  role: lead développeur à Bordeaux
+  resume: Applications métier, SaaS et API, du recueil du besoin au déploiement.
+  description: >-
+    Je conçois et développe des applications métier, des intranets et extranets, des SaaS et des API.
+    Je prends le projet au recueil du besoin et je l’accompagne jusqu’au déploiement.
+  argument: votre-projet
+  options:
+    - nom: concevoir
+      texte: Recueillir le besoin, poser l’architecture, découper en étapes livrables.
+    - nom: construire
+      texte: Développer par itérations courtes. Chaque livraison se teste en ligne.
+    - nom: transmettre
+      texte: Déployer, documenter et faire monter l’équipe en autonomie.
+  sections:
+    creations: CRÉATIONS
+    bibliotheques: BIBLIOTHÈQUES PHP
+    competences: ENVIRONNEMENT
+    bogues: BOGUES
+    contact: VOIR AUSSI
+  bogues: Un Minitel est resté branché quelque part dans cette page. Il répond toujours au 3615.
+  contact: "Un projet, une question sur une bibliothèque, un bug à signaler :"
+  pdf: Cette page en PDF
+  fichier_pdf: /keven-fr.pdf
+  reglages: Réglages
+  theme: { sombre: sombre, clair: clair }
+  evitement: Aller au contenu
+en:
+  titre: Keven, lead developer in Bordeaux
+  role: lead developer in Bordeaux
+  resume: Business applications, SaaS products and APIs, from gathering needs to deployment.
+  description: >-
+    I design and build business applications, intranets and extranets, SaaS products and APIs.
+    I take a project from the first conversation about needs through to deployment.
+  argument: your-project
+  options:
+    - nom: design
+      texte: Gather the needs, set the architecture, split the work into deliverable steps.
+    - nom: build
+      texte: Develop in short iterations. Every release can be tested online.
+    - nom: hand-over
+      texte: Deploy, document and help the team run it on its own.
+  sections:
+    creations: WORK
+    bibliotheques: PHP LIBRARIES
+    competences: ENVIRONMENT
+    bogues: BUGS
+    contact: SEE ALSO
+  bogues: A Minitel, the French online service from before the web, is still plugged in somewhere on this page. It answers to 3615.
+  contact: "A project, a question about a library, a bug to report:"
+  pdf: This page as a PDF
+  fichier_pdf: /keven-en.pdf
+  reglages: Settings
+  theme: { sombre: dark, clair: light }
+  evitement: Skip to content

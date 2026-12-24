@@ -1,0 +1,101 @@
+{%- assign t = site.data.textes[page.lang] -%}
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t.titre }}</title>
+<meta name="description" content="{{ t.resume | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="fr" href="{{ '/' | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ t.titre | escape }}">
+<meta property="og:description" content="{{ t.resume | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/partage.png' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icone.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/polices/xanh-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/manuel.css">
+<script>try{var c=localStorage.getItem('theme');if(c)document.documentElement.dataset.theme=c}catch(e){}</script>
+<script src="/assets/manuel.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">{{ t.evitement }}</a>
+<div class="page">
+<header class="entete">
+  <span>KEVEN(1)</span>
+  <nav aria-label="{{ t.reglages }}">
+    <a href="/" lang="fr" hreflang="fr"{% if page.lang == 'fr' %} aria-current="page"{% endif %}>français</a>
+    <a href="/en/" lang="en" hreflang="en"{% if page.lang == 'en' %} aria-current="page"{% endif %}>english</a>
+    <button type="button" id="theme" data-sombre="{{ t.theme.sombre }}" data-clair="{{ t.theme.clair }}" hidden></button>
+  </nav>
+</header>
+<main id="contenu">
+<div class="titre">
+  <h1>keven</h1>
+  <p>{{ t.role }}</p>
+</div>
+<section>
+  <h2>SYNOPSIS</h2>
+  <p class="synopsis"><b>keven</b>{% for o in t.options %} <span>[--{{ o.nom }}]</span>{% endfor %} <i>{{ t.argument }}</i></p>
+</section>
+<section>
+  <h2>DESCRIPTION</h2>
+  <div>
+    <p class="texte">{{ t.description }}</p>
+    <dl class="options">
+      {%- for o in t.options %}
+      <div><dt>--{{ o.nom }}</dt><dd>{{ o.texte }}</dd></div>
+      {%- endfor %}
+    </dl>
+  </div>
+</section>
+<section>
+  <h2>{{ t.sections.creations }}</h2>
+  <div class="creations">
+    {%- for c in site.data.creations %}
+    <article>
+      <h3 lang="fr">{{ c.nom }}</h3>
+      <p class="texte">{{ c[page.lang] }}</p>
+      <p class="liens"><a href="{{ c.url }}">{{ c.lien }}</a> <span>{{ c.outils }}</span></p>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+<section>
+  <h2>{{ t.sections.bibliotheques }}</h2>
+  <ul class="bibliotheques">
+    {%- for b in site.data.bibliotheques %}
+    <li><a href="{{ b.url }}"><b>{{ b.nom }}</b> <span>{{ b[page.lang] }}</span></a></li>
+    {%- endfor %}
+  </ul>
+</section>
+<section>
+  <h2>{{ t.sections.competences }}</h2>
+  <dl class="competences">
+    {%- for c in site.data.competences %}
+    <div><dt>{{ c.nom[page.lang] }}</dt><dd>{{ c.texte[page.lang] }}</dd></div>
+    {%- endfor %}
+  </dl>
+</section>
+<section class="ecran">
+  <h2>{{ t.sections.bogues }}</h2>
+  <p class="texte">{{ t.bogues }}</p>
+</section>
+<section>
+  <h2>{{ t.sections.contact }}</h2>
+  <div class="contact">
+    <p class="texte">{{ t.contact }}</p>
+    <a class="courriel" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    <a href="{{ site.github }}">{{ site.github | remove: 'https://' }}</a>
+    <a class="ecran" href="{{ t.fichier_pdf }}">{{ t.pdf }}</a>
+  </div>
+</section>
+</main>
+<footer class="pied"><span>keven.fr</span><span>Bordeaux</span><a href="/3615/{% if page.lang == 'en' %}?en{% endif %}" rel="nofollow">KEVEN(1)</a></footer>
+</div>
+</body>
+</html>

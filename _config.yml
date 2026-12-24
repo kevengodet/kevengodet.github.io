@@ -1,0 +1,5 @@
+title: keven.fr
+url: https://keven.fr
+email: hello@keven.fr
+github: https://github.com/kevengodet
+exclude: [README.md, LICENSE, outils, vendor, Gemfile, Gemfile.lock]

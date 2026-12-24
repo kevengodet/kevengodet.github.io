@@ -1,0 +1,36 @@
+- nom: flysystem-concatenate
+  url: https://github.com/kevengodet/flysystem-concatenate
+  fr: Concatène des fichiers dans Flysystem sans remplir la mémoire
+  en: Concatenates files in Flysystem without filling the memory
+- nom: append-stream
+  url: https://github.com/kevengodet/append-stream
+  fr: Met plusieurs flux bout à bout pour n’en faire qu’un
+  en: Joins several streams end to end into one
+- nom: symfony-console-live-table
+  url: https://github.com/kevengodet/symfony-console-live-table
+  fr: Un tableau de console qui se met à jour en direct
+  en: A console table that updates live
+- nom: instantiator
+  url: https://github.com/kevengodet/instantiator
+  fr: Crée un objet à partir de paramètres nommés
+  en: Builds an object from named parameters
+- nom: pipe
+  url: https://github.com/kevengodet/pipe
+  fr: Enchaîne des traitements sur une collection, à la demande
+  en: Chains lazy processing steps over a collection
+- nom: timeout
+  url: https://github.com/kevengodet/timeout
+  fr: Interrompt un code qui dépasse le temps imparti
+  en: Stops code that runs past its time limit
+- nom: ci-detect
+  url: https://github.com/kevengodet/ci-detect
+  fr: Reconnaît l’outil d’intégration continue qui exécute le code
+  en: Detects which CI service is running the code
+- nom: routing-interop
+  url: https://github.com/routing-interop
+  fr: Des interfaces communes aux routeurs PHP
+  en: Shared interfaces for PHP routers
+- nom: template-interop
+  url: https://github.com/template-interop
+  fr: Des interfaces communes aux moteurs de gabarits
+  en: Shared interfaces for template engines

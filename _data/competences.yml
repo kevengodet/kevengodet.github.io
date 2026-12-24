@@ -1,0 +1,12 @@
+- nom: { fr: Langages, en: Languages }
+  texte: { fr: "PHP, Python, JavaScript, SQL", en: "PHP, Python, JavaScript, SQL" }
+- nom: { fr: Frameworks, en: Frameworks }
+  texte: { fr: "Symfony, Laravel, Django", en: "Symfony, Laravel, Django" }
+- nom: { fr: Données, en: Data }
+  texte: { fr: "PostgreSQL, MySQL, Redis", en: "PostgreSQL, MySQL, Redis" }
+- nom: { fr: Production, en: Operations }
+  texte: { fr: "Linux, Docker, Nginx, Git", en: "Linux, Docker, Nginx, Git" }
+- nom: { fr: Web, en: Web }
+  texte: { fr: "API, WordPress, Magento, PrestaShop", en: "API, WordPress, Magento, PrestaShop" }
+- nom: { fr: Langues, en: Spoken }
+  texte: { fr: "Français, anglais", en: "French, English" }

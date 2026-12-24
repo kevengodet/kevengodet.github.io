@@ -1,0 +1,32 @@
+- nom: Observatoire de l’éducation
+  url: https://education.keven.fr
+  lien: education.keven.fr
+  outils: Python, PostgreSQL
+  fr: >-
+    Une veille sur l’école en France, de la maternelle au supérieur : textes officiels, réformes,
+    recherche, débats. Chaque semaine, une sélection résumée et sourcée.
+  en: >-
+    A watch on schooling in France, from nursery to university: official texts, reforms, research,
+    debate. Every week, a selection with summaries and sources.
+
+- nom: Les livres de la Librairie de l’éco
+  url: https://librairie.keven.fr
+  lien: librairie.keven.fr
+  outils: Python
+  fr: >-
+    Les livres présentés chaque semaine dans une émission d’économie, avec l’avis des chroniqueurs
+    et où les acheter en librairie indépendante. Le podcast est transcrit, puis une IA y repère les titres.
+  en: >-
+    The books discussed each week on a French economics show, with the panel’s opinions and where to buy
+    them from independent bookshops. The podcast is transcribed, then an AI picks out the titles.
+
+- nom: django-profiler
+  url: https://github.com/kevengodet/django-profiler
+  lien: github.com/kevengodet/django-profiler
+  outils: Python, Django
+  fr: >-
+    Le profileur de Symfony, refait pour Django : une barre de débogage dans la page et un tableau de bord
+    pour les requêtes SQL, les gabarits, le cache, la mémoire et les exceptions.
+  en: >-
+    The Symfony profiler, rebuilt for Django: a debug toolbar in the page and a dashboard for SQL queries,
+    templates, cache, memory and exceptions.
