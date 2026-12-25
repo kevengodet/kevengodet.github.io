@@ -60,7 +60,12 @@ article{display:flex;flex-direction:column;gap:.6rem}
 .bibliotheques span{color:var(--doux)}
 
 .contact{display:flex;flex-direction:column;align-items:flex-start;gap:.9rem}
-.courriel{font-size:clamp(2rem,6vw,4.5rem);line-height:1.15;letter-spacing:-.05em;text-decoration-thickness:2px;text-underline-offset:.16em}
+.courriel a,.courriel button{font:inherit;font-size:clamp(2rem,6vw,4.5rem);line-height:1.15;letter-spacing:-.05em;text-align:left;text-decoration:underline 2px var(--accent);text-underline-offset:.16em;overflow-wrap:anywhere}
+.courriel button{padding:0;border:0;background:none;color:inherit;cursor:pointer}
+.courriel button:hover{color:var(--accent)}
+.courriel button[aria-disabled]{color:var(--doux);cursor:progress}
+.courriel p,.courriel noscript{font-family:"DM Mono",ui-monospace,monospace;color:var(--doux)}
+.papier{display:none}
 
 @media (max-width:52rem){
   section,.options div,.competences div,.bibliotheques a{grid-template-columns:minmax(0,1fr)}
@@ -88,5 +93,5 @@ article{display:flex;flex-direction:column;gap:.6rem}
   .texte{max-width:none}
   .bibliotheques a{grid-template-columns:26ch minmax(0,1fr);gap:0 3mm;padding:.6mm 0}
   .contact{gap:1mm}
-  .courriel{font-size:20pt}
+  .papier{display:block;font:400 20pt/1.15 "Xanh Mono",monospace}
 }

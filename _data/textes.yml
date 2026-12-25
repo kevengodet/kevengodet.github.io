@@ -21,6 +21,11 @@ fr:
     contact: VOIR AUSSI
   bogues: Un Minitel est resté branché quelque part dans cette page. Il répond toujours au 3615.
   contact: "Un projet, une question sur une bibliothèque, un bug à signaler :"
+  courriel:
+    bouton: Afficher mon e-mail
+    attente: Vérification anti-robot…
+    echec: La vérification n’a pas abouti. Réessayez, ou passez par GitHub.
+    sans_js: L’adresse e-mail s’affiche avec JavaScript, pour la garder loin des robots.
   pdf: Cette page en PDF
   fichier_pdf: /keven-fr.pdf
   reglages: Réglages
@@ -49,6 +54,11 @@ en:
     contact: SEE ALSO
   bogues: A Minitel, the French online service from before the web, is still plugged in somewhere on this page. It answers to 3615.
   contact: "A project, a question about a library, a bug to report:"
+  courriel:
+    bouton: Show my email
+    attente: Checking that you are not a robot…
+    echec: The check did not go through. Try again, or use GitHub.
+    sans_js: The email address needs JavaScript to show, to keep it away from robots.
   pdf: This page as a PDF
   fichier_pdf: /keven-en.pdf
   reglages: Settings

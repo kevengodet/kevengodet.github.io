@@ -21,6 +21,9 @@
 <link rel="stylesheet" href="/assets/manuel.css">
 <script>try{var c=localStorage.getItem('theme');if(c)document.documentElement.dataset.theme=c}catch(e){}</script>
 <script src="/assets/manuel.js" defer></script>
+{%- if site.courriel.service and site.courriel.cle %}
+<script src="/assets/courriel.js" type="module"></script>
+{%- endif %}
 </head>
 <body>
 <a class="evitement" href="#contenu">{{ t.evitement }}</a>
@@ -85,11 +88,18 @@
   <h2>{{ t.sections.bogues }}</h2>
   <p class="texte">{{ t.bogues }}</p>
 </section>
-<section>
+<section id="contact">
   <h2>{{ t.sections.contact }}</h2>
   <div class="contact">
     <p class="texte">{{ t.contact }}</p>
-    <a class="courriel" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    {%- if site.courriel.service and site.courriel.cle %}
+    <div class="courriel ecran" id="courriel" data-service="{{ site.courriel.service }}" data-cle="{{ site.courriel.cle }}" data-attente="{{ t.courriel.attente }}" data-echec="{{ t.courriel.echec }}">
+      <button type="button" hidden>{{ t.courriel.bouton }}</button>
+      <p role="status"></p>
+      <noscript>{{ t.courriel.sans_js }}</noscript>
+    </div>
+    {%- endif %}
+    <a class="papier" href="{{ page.url | absolute_url }}">{{ page.url | absolute_url | remove: 'https://' }}</a>
     <a href="{{ site.github }}">{{ site.github | remove: 'https://' }}</a>
     <a class="ecran" href="{{ t.fichier_pdf }}">{{ t.pdf }}</a>
   </div>

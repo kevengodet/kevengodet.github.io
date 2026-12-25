@@ -13,7 +13,7 @@ const UI = {
     touches: { sommaire: 'Sommaire', retour: 'Retour', suite: 'Suite', guide: 'Guide', envoi: 'Envoi', langue: 'English', fin: 'Connexion/Fin' },
     gris: ['Gris d’origine', 'Couleur'],
     titres: ['Créations', 'Bibliothèques PHP', 'Compétences', 'Méthode', 'Contact', 'Guide'],
-    projet: 'Pour un projet ou une question.', code: 'Pour lire le code.',
+    projet: 'Pour un projet ou une question.', adresse: 'Demander l’adresse au manuel', code: 'Pour lire le code.',
     vide: 'Tapez d’abord un numéro de 1 à 5.', inconnu: 'Mot inconnu. La touche Guide liste ceux qui marchent.',
     guide: [['1 à 5', 'Ouvre une page. Suite et Retour passent de l’une à l’autre.'], ['php, django, éducation, livres, contact', 'Les mots aussi fonctionnent.'], ['Et le reste', 'Quelques commandes Unix ont survécu à la traversée. À vous de les trouver.']],
     reponses: { sudo: 'Accès refusé. Ceci est un Minitel.', whoami: 'Un visiteur de bon goût.', vim: 'Même ici, on ne sait pas comment en sortir.', rm: 'Rien à effacer : l’écran est en lecture seule.', ulla: 'Vous vous trompez de service.', 3615: 'Vous y êtes déjà.' },
@@ -23,7 +23,7 @@ const UI = {
     touches: { sommaire: 'Contents', retour: 'Back', suite: 'Next', guide: 'Guide', envoi: 'Send', langue: 'Français', fin: 'Hang up' },
     gris: ['Original grey', 'Colour'],
     titres: ['Work', 'PHP libraries', 'Skills', 'Method', 'Contact', 'Guide'],
-    projet: 'For a project or a question.', code: 'To read the code.',
+    projet: 'For a project or a question.', adresse: 'Ask the manual for the address', code: 'To read the code.',
     vide: 'Type a number from 1 to 5 first.', inconnu: 'Unknown word. The Guide key lists the ones that work.',
     guide: [['1 to 5', 'Opens a page. Next and Back move between them.'], ['php, django, education, books, contact', 'Words work too.'], ['And the rest', 'A few Unix commands survived the crossing. Yours to find.']],
     reponses: { sudo: 'Permission denied. This is a Minitel.', whoami: 'A visitor of good taste.', vim: 'Nobody knows how to quit it here either.', rm: 'Nothing to delete: this screen is read-only.', ulla: 'Wrong service.', 3615: 'You are already here.' },
@@ -50,7 +50,7 @@ function fiches(n) {
     () => D.bibliotheques.map((b) => ['', b[langue], b.url, b.nom]),
     () => D.competences.map((c) => [c.nom[langue], c.texte[langue]]),
     () => D.textes[langue].options.map((o) => [o.nom[0].toUpperCase() + o.nom.slice(1), o.texte]),
-    () => [['E-mail', u.projet, 'mailto:' + D.email, D.email], ['GitHub', u.code, D.github, D.github.replace('https://', '')]],
+    () => [...(D.courriel ? [['E-mail', u.projet, (langue === 'en' ? '/en/' : '/') + '#contact', u.adresse]] : []), ['GitHub', u.code, D.github, D.github.replace('https://', '')]],
     () => u.guide,
   ][n - 1]();
 }

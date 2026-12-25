@@ -9,7 +9,7 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="/assets/icone.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/minitel.css">
-<script type="application/json" id="donnees">{"textes":{{ site.data.textes | jsonify }},"creations":{{ site.data.creations | jsonify }},"bibliotheques":{{ site.data.bibliotheques | jsonify }},"competences":{{ site.data.competences | jsonify }},"email":{{ site.email | jsonify }},"github":{{ site.github | jsonify }}}</script>
+<script type="application/json" id="donnees">{"textes":{{ site.data.textes | jsonify }},"creations":{{ site.data.creations | jsonify }},"bibliotheques":{{ site.data.bibliotheques | jsonify }},"competences":{{ site.data.competences | jsonify }},"courriel":{% if site.courriel.service and site.courriel.cle %}true{% else %}false{% endif %},"github":{{ site.github | jsonify }}}</script>
 <script src="/assets/minitel.js" defer></script>
 </head>
 <body>

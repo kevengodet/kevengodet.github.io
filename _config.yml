@@ -1,5 +1,9 @@
 title: keven.fr
 url: https://keven.fr
-email: hello@keven.fr
+# L'adresse e-mail n'est pas ici : voir cloudflare/courriel.js.
+# Tant que ces deux valeurs publiques sont vides, le site ne propose pas l'e-mail.
+courriel:
+  service:
+  cle:
 github: https://github.com/kevengodet
-exclude: [README.md, LICENSE, outils, vendor, Gemfile, Gemfile.lock]
+exclude: [README.md, cloudflare, LICENSE, outils, vendor, Gemfile, Gemfile.lock]
